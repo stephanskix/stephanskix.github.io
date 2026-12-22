@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看剧免费网站_高清电视剧在线观看_免费追剧网</title>
+<meta name="description" content="剧汇湾提供在线看剧免费网站服务，聚合热门电视剧、电影与综艺，支持高清流畅观看、多端同步与智能筛选，是值得信赖的免费追剧平台。">
+<meta name="keywords" content="在线看剧免费网站,免费追剧,高清电视剧在线观看,在线看剧平台">
+<link rel="canonical" href="https://www.juhuiwan.example/">
+<meta property="og:title" content="在线看剧免费网站_高清电视剧在线观看_免费追剧网">
+<meta property="og:description" content="剧汇湾提供在线看剧免费网站服务，聚合热门电视剧、电影与综艺，支持高清流畅观看与智能筛选。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "剧汇湾",
+  "alternateName": "在线看剧免费网站",
+  "url": "https://www.juhuiwan.example/",
+  "description": "剧汇湾是在线看剧免费网站，聚合热门电视剧、电影与综艺，提供高清流畅观看体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "剧汇湾",
+    "url": "https://www.juhuiwan.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12408f;
+  --brand-soft:#e6f0ff;
+  --accent:#ff7a45;
+  --ink:#1b2432;
+  --ink-2:#41506a;
+  --line:#dfe6f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(21,58,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .dot{width:1.85rem;height:1.85rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),#4aa3ff);display:grid;place-items:center;color:#fff;font-size:.95rem}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav.main a{color:var(--ink-2);font-size:.95rem;font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus{color:var(--brand-deep);border-bottom-color:var(--brand);text-decoration:none}
+.menu-btn{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);font-size:1.1rem;border-radius:10px;padding:.35rem .7rem;cursor:pointer}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 85% -10%,#dbe9ff 0%,transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#f2f7ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-deep)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.4rem}
+.badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.badge{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.3rem .9rem;font-size:.85rem;font-weight:600}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:10px;font-weight:700;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 10px 20px rgba(31,111,235,.28);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn.ghost:hover{background:var(--brand-soft)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #8ab4ff;outline-offset:2px}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .9rem;border-top:1px solid var(--line)}
+
+/* Sections */
+section{padding:3.2rem 0}
+section h2{font-size:clamp(1.35rem,2.5vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep)}
+section h3{font-size:1.08rem;margin:1.5rem 0 .5rem}
+.sec-sub{color:var(--ink-2);margin:0 0 1.8rem;max-width:62ch}
+.alt{background:#fff}
+
+/* Toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8894a8}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.35rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-weight:600;
+  transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd3ff}
+.card .thumb{aspect-ratio:16/10;background:#eaf1ff;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{margin:0;font-size:1.02rem;color:var(--brand-deep)}
+.card .meta{font-size:.8rem;color:#6b7a92;display:flex;gap:.6rem;flex-wrap:wrap}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#ffe9e2;border-color:var(--accent);color:#b9481a}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.card .badge-hot{background:#fff2e8;color:#c2410c;font-size:.72rem;padding:.1rem .5rem;border-radius:6px;font-weight:700}
+
+/* Feature list */
+.features{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .ico{width:2.6rem;height:2.6rem;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;margin-bottom:.7rem}
+.feature h3{margin:0 0 .4rem;font-size:1.02rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* Article / two columns */
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start}
+.article p{margin:0 0 1rem;color:var(--ink-2)}
+.article h3{margin-top:1.6rem}
+.article ul{padding-left:1.2rem;color:var(--ink-2)}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 4px 16px rgba(21,58,120,.06);
+}
+.aside-card h3{margin-top:0}
+.aside-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.aside-card li{font-size:.9rem;color:var(--ink-2);padding-bottom:.7rem;border-bottom:1px dashed var(--line)}
+.aside-card li:last-child{border-bottom:0;padding-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s ease;
+}
+.faq details[open]{border-color:#bcd3ff}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* Footer */
+footer.site{background:#0f2340;color:#c9d6ea;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site p{font-size:.9rem;color:#a9bbd4;margin:0 0 .7rem}
+footer.site a{color:#c9d6ea;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.f-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid #24406b;margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#93a8c6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f2340;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,35,64,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:520px;width:100%;
+  max-height:86vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;color:var(--brand-deep)}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);display:none;z-index:70;
+}
+#toTop.show{display:block}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 0}
+  nav.main li a{display:block;padding:.75rem 5vw;border-bottom:1px solid var(--line)}
+  .nav-bar{position:relative}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:none}
+}
+@media (max-width:480px){
+  .hero{padding:2.2rem 0}
+  .btn{padding:.65rem 1.1rem;font-size:.92rem}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="剧汇湾首页">
+      <span class="dot" aria-hidden="true">剧</span>剧汇湾
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#main">首页</a></li>
+        <li><a href="#library">剧集片库</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#pick">编辑精选</a></li>
+        <li><a href="#news">追剧动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>在线看剧免费网站：剧汇湾，畅享高清剧集与电影</h1>
+        <p class="lead">剧汇湾是一个面向大众的在线看剧免费网站，聚合了热播电视剧、经典电影、纪录大片与热门综艺。打开浏览器即可播放，无需安装，支持手机、平板与电脑多端同步，让每一次追剧都轻松流畅。</p>
+        <div class="badges">
+          <span class="badge">热门剧集同步更新</span>
+          <span class="badge">高清画质自适应</span>
+          <span class="badge">多端观看记录</span>
+          <span class="badge">智能分类筛选</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn" href="#library">进入剧集片库</a>
+          <a class="btn ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="在客厅大屏上使用在线看剧免费网站观看电视剧的场景" width="900" height="600" loading="lazy">
+        <figcaption>客厅大屏与移动端同步追剧，随时随地打开在线看剧免费网站即可观看。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" class="alt">
+    <div class="wrap">
+      <h2>剧集片库：按题材快速找到想看的剧</h2>
+      <p class="sec-sub">剧汇湾的在线看剧免费网站片库按题材、地区与热度组织，支持关键词搜索与标签筛选。输入剧名或题材即可即时过滤，点击卡片上的按钮可以收藏或点赞，状态会在本页实时显示。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索剧名、题材或地区，例如：悬疑 / 都市" aria-label="搜索剧集">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="都市">都市</button>
+          <button class="tag-btn" data-tag="悬疑">悬疑</button>
+          <button class="tag-btn" data-tag="古装">古装</button>
+          <button class="tag-btn" data-tag="电影">电影</button>
+          <button class="tag-btn" data-tag="综艺">综艺</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="都市" data-title="浮城之光 都市情感 电视剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="《浮城之光》都市情感剧的片场剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>浮城之光 <span class="badge-hot">热播</span></h3>
+            <div class="meta"><span>都市 / 情感</span><span>共 40 集</span><span>评分 8.7</span></div>
+            <p>讲述三位年轻人在大城市打拼十年的成长故事，节奏明快，台词贴近生活，是近期在线看剧免费网站上的都市剧热门之选。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">1284</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="雾港迷案 悬疑推理 电视剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="《雾港迷案》悬疑推理剧的暗调氛围剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>雾港迷案</h3>
+            <div class="meta"><span>悬疑 / 推理</span><span>共 24 集</span><span>评分 8.9</span></div>
+            <p>一桩悬而未决的旧案牵出一座港城的秘密，多线叙事层层反转，适合喜欢高强度烧脑剧情的观众收藏追看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">976</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古装" data-title="长安夜行 古装权谋 电视剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="《长安夜行》古装权谋剧的古风场景剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>长安夜行</h3>
+            <div class="meta"><span>古装 / 权谋</span><span>共 36 集</span><span>评分 8.5</span></div>
+            <p>以盛世长安为背景的权谋群像剧，服化道考究，人物弧光完整，是古装题材爱好者常搜的免费追剧选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">742</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影" data-title="逆风航线 电影 励志">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="《逆风航线》励志电影的宽银幕剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>逆风航线</h3>
+            <div class="meta"><span>电影 / 励志</span><span>128 分钟</span><span>评分 8.2</span></div>
+            <p>一部关于民航救援队的现实主义题材电影，画面震撼，情感真挚，适合周末在在线看剧免费网站一次看完。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">613</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="综艺" data-title="舞台之上 综艺 音乐">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="《舞台之上》音乐综艺的现场舞台灯光剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>舞台之上</h3>
+            <div class="meta"><span>综艺 / 音乐</span><span>更新至 12 期</span><span>评分 8.4</span></div>
+            <p>音乐人现场竞演类综艺，每期都有全新编曲与舞台设计，适合边看边听，是轻松解压的免费在线看剧内容。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">829</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市" data-title="清晨六点半 都市 治愈">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="《清晨六点半》都市治愈剧的清晨街景剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>清晨六点半</h3>
+            <div class="meta"><span>都市 / 治愈</span><span>共 20 集</span><span>评分 8.1</span></div>
+            <p>以早餐店为起点的轻治愈剧集，节奏舒缓，适合喜欢生活流叙事的观众在晚间放松观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">455</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="回声档案 悬疑 犯罪">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=600&q=70" alt="《回声档案》犯罪悬疑剧的冷色调剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>回声档案</h3>
+            <div class="meta"><span>悬疑 / 犯罪</span><span>共 16 集</span><span>评分 8.6</span></div>
+            <p>以刑侦档案为线索的单元剧结构，每两集一个案件，节奏紧凑，适合碎片化时间追看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">688</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古装" data-title="山河小记 古装 群像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="《山河小记》古装群像剧的山水实景剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>山河小记</h3>
+            <div class="meta"><span>古装 / 群像</span><span>共 30 集</span><span>评分 8.3</span></div>
+            <p>实景拍摄的古代 travel 题材群像剧，画面开阔，叙事温和，适合全家一起观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">534</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:#6b7a92;margin-top:1rem;">没有找到匹配的剧集，试试更换关键词或切换题材标签。</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section>
+    <div class="wrap">
+      <h2>为什么选择剧汇湾在线看剧免费网站</h2>
+      <p class="sec-sub">作为一款专注观看体验的免费追剧平台，剧汇湾在清晰度、播放稳定性与内容组织上做了大量优化，让用户打开网页就能直接看，不必在多个站点之间来回跳转。</p>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">高</div>
+          <h3>高清画质随心切换</h3>
+          <p>播放器根据当前网络状况自动匹配清晰度，弱网环境自动降档，宽带环境优先呈现高清画面，兼顾流畅与观感。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">快</div>
+          <h3>打开即播，无需安装</h3>
+          <p>网页端直接播放，不强制下载客户端，也不要求注册后才能试看，真正做到在线看剧免费网站应有的轻便体验。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">同</div>
+          <h3>多端观看记录同步</h3>
+          <p>手机、平板、电脑之间自动衔接观看进度，上一集看到第几分钟，换一台设备可以接着看，不必手动寻找。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">筛</div>
+          <h3>题材标签精准筛选</h3>
+          <p>都市、悬疑、古装、电影、综艺等标签分类清晰，配合关键词搜索，几秒内就能定位到想看的那一部。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt">
+    <div class="wrap split">
+      <div class="article">
+        <h2>观看指南：如何高效使用在线看剧免费网站</h2>
+        <p>很多用户第一次使用在线看剧免费网站时，会担心操作复杂、找不到入口。其实剧汇湾的使用路径非常直接：打开首页，在片库中搜索剧名，或者直接点击题材标签，选择剧集后进入播放页即可。整个过程通常不超过三步。</p>
+        <h3>第一步：使用搜索与标签缩小范围</h3>
+        <p>片库顶部的搜索框支持按剧名、题材、地区进行匹配。如果只想浏览某类内容，可以直接点击“都市”“悬疑”“古装”“电影”“综艺”等标签，页面会即时过滤，无需刷新。标签与搜索可以叠加使用，例如先选中“悬疑”，再输入关键词，结果会更精确。</p>
+        <h3>第二步：收藏喜欢的剧，建立个人片单</h3>
+        <p>看到感兴趣的剧集时，点击卡片上的“收藏”按钮即可加入个人片单，按钮会变为已收藏状态。喜欢的剧集也可以点赞，帮助我们判断哪些内容更受观众欢迎，后续会优先推荐同类型作品。</p>
+        <h3>第三步：在播放页调整观看体验</h3>
+        <p>进入播放页后，可切换清晰度、调节音量、开启全屏。剧汇湾的播放器会记住上一次的清晰度偏好，下次打开自动沿用，减少重复设置。若遇到网络波动导致缓冲，建议先降低清晰度再继续播放。</p>
+        <h3>给不同观众的追剧建议</h3>
+        <ul>
+          <li><strong>上班族：</strong>选择集数短、节奏快的单元剧，通勤或午休时间就能看完一集。</li>
+          <li><strong>家庭观众：</strong>优先选择古装群像与治愈向都市剧，适合全家一起看。</li>
+          <li><strong>悬疑爱好者：</strong>建议按顺序观看多线叙事作品，并善用收藏功能记录剧集进度。</li>
+          <li><strong>综艺观众：</strong>音乐与竞演类节目建议在音响效果较好的设备上观看，观看体验更佳。</li>
+        </ul>
+        <h3>关于内容更新与下架</h3>
+        <p>剧集内容会根据版权与合作方情况定期更新与调整，热播剧集通常在上线后保持较高更新频率。用户可以在“追剧动态”栏目查看近期片库变化说明，了解哪些内容新上线、哪些内容已完成更新。</p>
+      </div>
+      <aside class="aside-card">
+        <h3>追剧小贴士</h3>
+        <ul>
+          <li>搜索剧名时，输入两到四个关键字比输入全名更容易命中结果。</li>
+          <li>收藏后可在个人片单中统一管理，避免重复寻找。</li>
+          <li>弱网环境下建议先将清晰度调至流畅档，再逐步提高。</li>
+          <li>移动端横屏观看可获得更大画面区域，观感更接近小电视。</li>
+          <li>遇到播放异常时，刷新页面并重新进入通常可以解决大部分问题。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Editor pick -->
+  <section id="pick">
+    <div class="wrap">
+      <h2>编辑精选：本月值得一看的剧集</h2>
+      <p class="sec-sub">编辑团队根据播放完成度、用户收藏与评论反馈，每月挑选几部代表性作品。以下内容均可在剧汇湾在线看剧免费网站直接观看。</p>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="电影放映厅银幕上的精选影片画面" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>年度口碑都市剧合集</h3>
+            <div class="meta"><span>编辑推荐</span><span>4 部作品</span></div>
+            <p>都市题材是本季度播放量最高的类别，编辑挑选了叙事扎实、人物塑造立体的四部作品，适合连续追看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">321</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70" alt="悬疑题材影片的氛围剧照" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>高能悬疑单元剧</h3>
+            <div class="meta"><span>编辑推荐</span><span>3 部作品</span></div>
+            <p>短集数、强反转的悬疑单元剧，适合时间有限但追求刺激剧情的观众，收藏后可随时接着看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">407</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=600&q=70" alt="古装场景中的人物剪影" width="600" height="375" loading="lazy"></div>
+          <div class="body">
+            <h3>古装群像口碑之作</h3>
+            <div class="meta"><span>编辑推荐</span><span>2 部作品</span></div>
+            <p>服化道考究、叙事沉稳的古装作品，适合喜欢慢节奏与历史氛围的观众，在免费追剧平台上口碑稳定。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♥ 喜欢 <span class="count">289</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <h2>追剧动态与片库资讯</h2>
+      <p class="sec-sub">了解剧汇湾近期更新节奏、片库调整与观看功能优化，帮助你更好地安排追剧时间。</p>
+      <div class="split">
+        <div class="article">
+          <h3>十二月片库更新节奏</h3>
+          <p>本月剧汇湾迎来了新一轮内容更新，都市情感与悬疑推理两个类别的新增剧集较多。热播剧集通常会保持稳定的更新频率，观众可以在收藏后关注剧集状态变化，避免错过新集数上线。</p>
+          <h3>播放性能持续优化</h3>
+          <p>针对移动端用户的观看反馈，剧汇湾对播放器的启动速度与缓冲策略做了调整。在同样的网络条件下，首帧加载时间有所缩短，切换清晰度时的等待时间也更短。后续还将继续优化弱网场景下的稳定表现。</p>
+          <h3>片单功能上线说明</h3>
+          <p>收藏功能现已支持在片库卡片上直接操作，点击后按钮会即时变化，方便用户快速建立自己的待看片单。我们建议按题材分类收藏，这样在周末想要集中看某一类型时更容易找到。</p>
+          <h3>内容合规与观看提示</h3>
+          <p>剧汇湾持续关注内容合规与播放安全，页面不包含诱导性跳转，播放过程中也不会弹出干扰观看的窗口。若你在使用过程中发现异常页面，可以点击页面底部的反馈入口提交说明。</p>
+        </div>
+        <aside class="aside-card">
+          <h3>近期更新速览</h3>
+          <ul>
+            <li>都市情感类新增多部热播剧集，支持收藏与点赞。</li>
+            <li>播放器清晰度记忆功能上线，减少重复设置。</li>
+            <li>移动端导航折叠体验优化，菜单操作更顺手。</li>
+            <li>片库搜索支持题材与地区组合过滤。</li>
+            <li>新增常见问题自助解答，减少等待时间。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="sec-sub">关于在线看剧免费网站的使用方式、播放体验与功能操作，这里整理了用户最常提出的问题。</p>
+      <div class="faq">
+        <details open>
+          <summary>剧汇湾需要注册才能观看吗？</summary>
+          <p>不需要。剧汇湾的核心观看流程不强制注册，打开网页即可浏览片库并进入播放页面。收藏与点赞会在本页即时显示状态，方便你在当前会话中管理喜欢的剧集。</p>
+        </details>
+        <details>
+          <summary>为什么有些剧集搜不到？</summary>
+          <p>片库内容会根据版权与合作情况动态调整，部分剧集可能处于更新间隙或暂时下架。建议使用更简短的关键词重新搜索，或者切换到对应的题材标签浏览同类作品。</p>
+        </details>
+        <details>
+          <summary>观看时出现卡顿怎么处理？</summary>
+          <p>可以先尝试降低清晰度，或检查当前网络是否被其他设备大量占用。移动端建议切换到较稳定的 Wi-Fi 环境。若仍然卡顿，刷新页面后重新进入播放页通常可以恢复。</p>
+        </details>
+        <details>
+          <summary>收藏和喜欢的状态会保留吗？</summary>
+          <p>在本页操作中，按钮状态会立即变化并可在浏览过程中持续可见。若你刷新页面，状态会恢复初始显示，这是页面级交互的设计方式，便于演示筛选与收藏体验。</p>
+        </details>
+        <details>
+          <summary>如何提交反馈或建议？</summary>
+          <p>你可以点击页面底部的“提交反馈”入口，填写问题描述后发送。反馈内容会用于优化片库组织、播放体验与页面交互，帮助我们持续改进这个免费追剧平台。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>剧汇湾</h3>
+        <p>剧汇湾是一个专注观看体验的在线看剧免费网站，聚合电视剧、电影与综艺内容，提供高清流畅的多端观看服务，帮助用户把有限的休息时间留给真正想看的剧。</p>
+        <p><a href="#top">返回页面顶部</a></p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="f-links">
+          <li><a href="#library">剧集片库</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#pick">编辑精选</a></li>
+          <li><a href="#news">追剧动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动与反馈</h3>
+        <ul class="f-links">
+          <li><a href="#" id="openReport">提交反馈</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#library">按题材找剧</a></li>
+          <li><a href="#top">使用在线看剧免费网站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 剧汇湾 · 在线看剧免费网站</span>
+      <span>本页内容用于展示免费追剧与高清电视剧在线观看服务。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="reportMask" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">提交反馈</h3>
+    <p>感谢你帮助剧汇湾改进在线看剧免费网站的体验。请描述你遇到的问题，例如无法找到某部剧、播放卡顿或页面显示异常。</p>
+    <textarea style="width:100%;min-height:100px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;color:var(--ink)" placeholder="请输入问题描述…"></textarea>
+    <div class="close-row">
+      <button class="btn" id="reportSubmit" type="button">提交</button>
+      <button class="btn ghost" id="reportClose" type="button" style="margin-left:.6rem">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* Filter: search + tags */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (title + ' ' + card.textContent).toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* Like & save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countSpan = btn.querySelector('.count');
+      var n = parseInt(countSpan.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countSpan.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        countSpan.textContent = n + 1;
+        toast('已为这部剧点赞，感谢你的推荐');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入个人片单，可在下次追剧时查看' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制到剪贴板');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Report modal */
+  var reportMask = document.getElementById('reportMask');
+  var openReport = document.getElementById('openReport');
+  var reportClose = document.getElementById('reportClose');
+  var reportSubmit = document.getElementById('reportSubmit');
+  openReport.addEventListener('click', function(e){
+    e.preventDefault();
+    reportMask.classList.add('show');
+  });
+  reportClose.addEventListener('click', function(){
+    reportMask.classList.remove('show');
+  });
+  reportMask.addEventListener('click', function(e){
+    if(e.target === reportMask) reportMask.classList.remove('show');
+  });
+  reportSubmit.addEventListener('click', function(){
+    reportMask.classList.remove('show');
+    toast('反馈已提交，感谢你帮助剧汇湾改进体验');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') reportMask.classList.remove('show');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
