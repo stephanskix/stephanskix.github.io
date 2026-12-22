@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>薰衣草实验室入口_平静护肤成分实验_精油配方档案</title>
+<meta name="description" content="薰衣草实验室入口是芳香植物研究品牌站点，提供平静护肤成分实验记录、精油配方档案、产地追踪与安全检测信息，帮助用户科学了解薰衣草应用。">
+<meta name="keywords" content="薰衣草实验室入口,平静护肤成分实验,精油配方档案,芳香植物研究">
+<meta name="theme-color" content="#4b3b78">
+<link rel="canonical" href="https://www.lavende-lab.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "薰衣草实验室入口",
+  "url": "https://www.lavende-lab.example/",
+  "description": "薰衣草实验室入口，专注平静护肤成分实验与精油配方档案的芳香植物研究品牌站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "薰衣草实验室入口",
+    "logo": "https://www.lavende-lab.example/logo.svg"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#4b3b78;
+  --primary-light:#6a58a3;
+  --accent:#9c7bd6;
+  --accent-soft:#e9e2f7;
+  --ink:#232034;
+  --ink-soft:#55506b;
+  --paper:#f7f6fb;
+  --card:#ffffff;
+  --line:#e2def0;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(75,59,120,.10);
+  --shadow-hover:0 18px 42px rgba(75,59,120,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none;transition:color .2s ease}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:1.75rem}
+h3{font-size:1.18rem}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--accent-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--primary);font-weight:700;
+}
+.site-nav ul{
+  display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;
+}
+.site-nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.35rem 0;position:relative;
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;
+}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{transform:scaleX(1)}
+.site-nav a:hover{color:var(--primary)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(156,123,214,.28),transparent 60%),
+    radial-gradient(700px 380px at 100% 10%,rgba(106,88,163,.20),transparent 60%),
+    linear-gradient(180deg,#f1edfb 0%,var(--paper) 100%);
+  padding:4.2rem 0 3.4rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--primary);font-size:.82rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:0 4px 14px rgba(75,59,120,.08);
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.01em}
+.hero h1 span{color:var(--primary-light)}
+.hero-lead{font-size:1.06rem;color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(75,59,120,.28)}
+.btn-primary:hover{background:var(--primary-light);color:#fff;transform:translateY(-2px);box-shadow:0 14px 30px rgba(75,59,120,.34)}
+.btn-ghost{background:#fff;color:var(--primary);border-color:var(--line)}
+.btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--primary)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-card{
+  background:#fff;border-radius:24px;padding:.9rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{
+  font-size:.85rem;color:var(--ink-soft);padding:.7rem .5rem .2rem;text-align:center;
+}
+
+/* Section basics */
+section{padding:4rem 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.5rem;display:block;
+}
+.section-head p{color:var(--ink-soft)}
+.alt-bg{background:linear-gradient(180deg,#fff 0%,#f4f1fb 100%)}
+
+/* Entry cards */
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:4px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  opacity:0;transition:opacity .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--accent)}
+.card:hover::before{opacity:1}
+.card-icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--primary);font-size:1.25rem;font-weight:800;
+  margin-bottom:1rem;
+}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.card-meta{
+  margin-top:1rem;font-size:.82rem;color:var(--accent);font-weight:700;
+  display:flex;align-items:center;gap:.4rem;
+}
+
+/* Filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:all .2s ease;
+}
+.tab:hover{border-color:var(--accent);color:var(--primary)}
+.tab.is-active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.tab:focus-visible{outline:3px solid var(--accent)}
+
+/* Archive */
+.archive-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.archive-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.archive-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.archive-item img{
+  width:100%;height:100%;min-height:120px;object-fit:cover;border-radius:12px;
+}
+.archive-item h3{font-size:1.02rem;margin-bottom:.35rem}
+.archive-item p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.6rem}
+.archive-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--primary);
+  background:var(--accent-soft);padding:.15rem .6rem;border-radius:999px;
+}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2.5rem 1rem;
+}
+.empty-tip.show{display:block}
+
+/* Timeline */
+.timeline{position:relative;padding-left:2rem;margin:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.45rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--accent),var(--accent-soft));
+}
+.timeline li{position:relative;padding:0 0 1.8rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.42rem;
+  width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--accent);
+}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.timeline h3{font-size:1.05rem;margin:.25rem 0 .35rem}
+.timeline p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* People */
+.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.person img{
+  width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .9rem;
+  border:3px solid var(--accent-soft);
+}
+.person h3{font-size:1.05rem;margin-bottom:.2rem}
+.person .role{font-size:.83rem;color:var(--accent);font-weight:700;margin-bottom:.7rem}
+.person p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.person-actions{display:flex;justify-content:center;gap:.5rem;margin-top:1rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;font-weight:700;
+  transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--primary);background:var(--accent-soft)}
+.mini-btn.is-active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.like-btn .count{font-variant-numeric:tabular-nums}
+
+/* Process list */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.process-step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);position:relative;
+}
+.process-step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.4rem;
+  width:30px;height:30px;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;
+}
+.process-step h3{margin:.5rem 0 .4rem;font-size:1rem}
+.process-step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* Search & notes */
+.search-row{
+  display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.6rem;
+}
+.search-row input{
+  flex:1 1 240px;padding:.72rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  font-size:.95rem;
+}
+.search-row input::placeholder{color:#9a95b0}
+.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.note:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.note h3{font-size:1.02rem}
+.note p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.note-foot{display:flex;align-items:center;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.note .tag{font-size:.74rem;font-weight:700;color:var(--primary);background:var(--accent-soft);padding:.15rem .6rem;border-radius:999px}
+.hide{display:none !important}
+
+/* FAQ */
+.faq-list{display:grid;gap:.9rem;max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:0 6px 18px rgba(75,59,120,.06);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;
+  font-weight:700;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .chev{transition:transform .25s ease;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* Footer */
+.site-footer{
+  background:#2a2344;color:#cfc8e8;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b8afd6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfc8e8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.84rem;color:#9c93bd;
+}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(75,59,120,.34);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s ease;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:#2a2344;color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:90;opacity:0;visibility:hidden;
+  transition:all .25s ease;box-shadow:0 12px 30px rgba(42,35,68,.35);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-card{transform:none;max-width:640px}
+  .entry-grid,.people-grid,.note-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  h2{font-size:1.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(75,59,120,.12);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;gap:0;padding:.6rem 4vw 1rem}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:.85rem 0;font-size:1rem}
+  section{padding:3rem 0}
+  .entry-grid,.people-grid,.note-grid,.archive-grid,.process-grid{grid-template-columns:1fr}
+  .archive-item{grid-template-columns:1fr}
+  .archive-item img{min-height:170px}
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .back-top{right:.9rem;bottom:.9rem;width:42px;height:42px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="薰衣草实验室入口 首页">
+      <span class="logo-mark" aria-hidden="true">薰</span>
+      薰衣草实验室入口
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      ☰ 菜单
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entries">实验入口</a></li>
+        <li><a href="#archives">配方档案</a></li>
+        <li><a href="#timeline">研究进展</a></li>
+        <li><a href="#people">研究员</a></li>
+        <li><a href="#notes">成分笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">芳香植物研究 · 平静护肤方向</span>
+        <h1 id="hero-title">薰衣草实验室入口：<span>把一株植物的平静，写进可验证的配方</span></h1>
+        <p class="hero-lead">
+          薰衣草实验室入口是一个面向公众开放的芳香植物研究窗口。我们围绕平静护肤成分实验、精油配方档案与产地追踪，记录每一次蒸馏、每一轮稳定性测试与每一份使用建议，让“舒缓”“放松”这些词不再停留在香气描述，而能被读懂、能被复核、能被日常使用。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">进入实验入口</a>
+          <a class="btn btn-ghost" href="#archives">浏览配方档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26</strong><span>公开配方档案</span></div>
+          <div><strong>9</strong><span>产地批次追踪</span></div>
+          <div><strong>4</strong><span>年度稳定测试</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=70"
+             alt="成片盛开的薰衣草田，用于薰衣草实验室入口的产地追踪与原料研究" loading="eager">
+        <figcaption>产地追踪 · 高原薰衣草花序采样现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Entries -->
+  <section id="entries" aria-labelledby="entries-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Lab Entries</span>
+        <h2 id="entries-title">三条公开实验入口</h2>
+        <p>薰衣草实验室入口并非单一入口，而是三条并行的研究通道。它们分别面向成分、配方与日常使用，彼此共享同一套原料批次与检测数据，方便你从任意一条通道进入并逐步看全整个过程。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>平静护肤成分实验</h3>
+          <p>围绕芳樟醇、乙酸芳樟酯等主要成分的比例变化，观察其在乳液、精华与水剂中的表现差异。每轮实验都会记录原料批次、提取方式与感官评估结果，并保留未添加对照样。</p>
+          <div class="card-meta">成分通道 · 12 份实验记录</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>精油配方档案</h3>
+          <p>从单方到复方，档案库收录了薰衣草与雪松、甜橙、洋甘菊等植物的配比逻辑。每份档案包含用途场景、建议稀释比例、避光与保存方式，以及常见误区的说明。</p>
+          <div class="card-meta">配方通道 · 26 份公开档案</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>产地与批次追踪</h3>
+          <p>原料来自不同海拔与土壤条件的种植区，花香强度、含水率与蒸馏时间都会影响最终气味轮廓。我们按批次建档，公开采样时间、晾晒方式与入库检测节点。</p>
+          <div class="card-meta">原料通道 · 9 个批次在档</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Archives with filter -->
+  <section id="archives" class="alt-bg" aria-labelledby="archives-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Formula Archive</span>
+        <h2 id="archives-title">配方档案：按场景筛选</h2>
+        <p>点击下方标签即可筛选配方档案。所有档案均对应薰衣草实验室入口的公开检测记录，适合作为日常调香与护肤搭配的参考起点，而非替代专业建议。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="配方场景筛选">
+        <button class="tab is-active" data-filter="all" role="tab" aria-selected="true">全部档案</button>
+        <button class="tab" data-filter="skin" role="tab" aria-selected="false">舒缓护肤</button>
+        <button class="tab" data-filter="sleep" role="tab" aria-selected="false">夜间放松</button>
+        <button class="tab" data-filter="spray" role="tab" aria-selected="false">空间喷雾</button>
+        <button class="tab" data-filter="base" role="tab" aria-selected="false">基础稀释</button>
+      </div>
+
+      <div class="archive-grid" id="archiveGrid">
+        <article class="archive-item" data-cat="skin">
+          <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=70"
+               alt="薰衣草舒缓护肤乳液配方实验中的原料与量杯" loading="lazy">
+          <div>
+            <span class="archive-tag">舒缓护肤</span>
+            <h3>薰衣草舒缓乳液 0.4%</h3>
+            <p>以低比例精油配合角鲨烷与泛醇，适合面部与手臂的日常涂抹测试。实验重点在于香气是否喧宾夺主，以及涂抹后十分钟内的肤感变化。</p>
+          </div>
+        </article>
+        <article class="archive-item" data-cat="sleep">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70"
+               alt="夜间放松场景中的薰衣草精油与棉麻织物" loading="lazy">
+          <div>
+            <span class="archive-tag">夜间放松</span>
+            <h3>睡前枕边香氛 0.6%</h3>
+            <p>将薰衣草与少量甜橙调配后稀释于荷荷巴油，用于棉麻织物表面的短时香气补充。档案记录了无香对照组的体感反馈差异。</p>
+          </div>
+        </article>
+        <article class="archive-item" data-cat="spray">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=70"
+               alt="空间喷雾配方实验中使用的喷瓶与薰衣草枝条" loading="lazy">
+          <div>
+            <span class="archive-tag">空间喷雾</span>
+            <h3>书房清透喷雾 0.3%</h3>
+            <p>以纯水、少量乙醇与薰衣草精油构成，用于改善密闭空间的沉闷感。实验对比了不同乙醇浓度下的雾化颗粒与干燥速度。</p>
+          </div>
+        </article>
+        <article class="archive-item" data-cat="base">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=70"
+               alt="基础稀释比例实验中使用的滴管瓶与植物油" loading="lazy">
+          <div>
+            <span class="archive-tag">基础稀释</span>
+            <h3>基础稀释比例速查</h3>
+            <p>从 0.2% 到 2% 的稀释刻度对应不同使用场景，档案给出每 10 毫升基底油所需滴数，并标注敏感肌与儿童使用时的保守取值。</p>
+          </div>
+        </article>
+        <article class="archive-item" data-cat="skin">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=70"
+               alt="薰衣草舒缓洁面配方的实验记录与器皿" loading="lazy">
+          <div>
+            <span class="archive-tag">舒缓护肤</span>
+            <h3>洁面后的舒缓水剂</h3>
+            <p>以低浓度薰衣草纯露为基础，加入少量甘油，测试洁面后的即时安抚感。档案强调纯露与精油的功能差异，避免混用。</p>
+          </div>
+        </article>
+        <article class="archive-item" data-cat="sleep">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=70"
+               alt="夜间放松配方中使用的深色玻璃瓶与薰衣草干花" loading="lazy">
+          <div>
+            <span class="archive-tag">夜间放松</span>
+            <h3>深色瓶避光保存指南</h3>
+            <p>精油在光照与高温条件下成分比例会缓慢变化。档案说明了深色玻璃、阴凉存放与开封后建议使用周期之间的关系。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下没有匹配的配方档案，请切换标签查看其他场景。</p>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Research Timeline</span>
+        <h2 id="timeline-title">研究进展与事件记录</h2>
+        <p>薰衣草实验室入口按季度更新公开记录。以下节点记录了采样、实验、复检与档案发布的关键时间，帮助你理解每一份配方档案背后的积累过程。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月</time>
+          <h3>冬季批次入库与香气复检</h3>
+          <p>新一批高原薰衣草完成入库检测，含水率与气味轮廓与上一季相比更偏草本调。复检同时确认了深色瓶分装后的稳定性表现，相关数据已同步至配方档案。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-05">2026 年 9 月</time>
+          <h3>平静护肤成分实验第四轮完成</h3>
+          <p>本轮实验比较了 0.2%、0.4% 与 0.6% 三种添加比例在乳液基质中的感官差异，并加入无香对照组。记录显示低比例更容易被日常使用接受。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-22">2026 年 6 月</time>
+          <h3>采收期产地采样启动</h3>
+          <p>在花序初开与盛开两个阶段分别采样，观察蒸馏时间对芳樟醇比例的影响。采样记录与晾晒条件一并公开，供后续批次对照使用。</p>
+        </li>
+        <li>
+          <time datetime="2026-03-10">2026 年 3 月</time>
+          <h3>换季使用提示专题上线</h3>
+          <p>换季期间皮肤状态波动较大，专题整理了三类常见场景的稀释建议与观察要点，并补充了过敏反应的自我排查流程说明。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section id="people" class="alt-bg" aria-labelledby="people-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Researchers</span>
+        <h2 id="people-title">站在薰衣草实验室入口的人</h2>
+        <p>我们是一支由植物学、配方与内容编辑组成的小团队。每个人负责不同环节，但都坚持同一件事：把实验结果写清楚，把不确定的地方标出来。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70"
+               alt="负责产地追踪的植物研究员肖像" loading="lazy">
+          <h3>沈知微</h3>
+          <p class="role">植物研究员 · 产地追踪</p>
+          <p>负责采样计划与批次建档，长期关注海拔与晾晒方式对薰衣草气味轮廓的影响。</p>
+          <div class="person-actions">
+            <button class="mini-btn like-btn" data-like="1"><span class="count">128</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70"
+               alt="负责配方比例的调配师肖像" loading="lazy">
+          <h3>程越</h3>
+          <p class="role">调配师 · 配方档案</p>
+          <p>主理复方配比与稀释刻度设计，擅长把复杂的比例关系写成可执行的日常步骤。</p>
+          <div class="person-actions">
+            <button class="mini-btn like-btn" data-like="2"><span class="count">203</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70"
+               alt="负责成分笔记整理的内容编辑肖像" loading="lazy">
+          <h3>林杳</h3>
+          <p class="role">内容编辑 · 成分笔记</p>
+          <p>把实验记录翻译成可读的说明文字，并核对每一处数据引用与使用提示的表述。</p>
+          <div class="person-actions">
+            <button class="mini-btn like-btn" data-like="3"><span class="count">96</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="process-title">从一株植物到一份档案的四个步骤</h2>
+        <p>每一份公开档案都经历相同的流程。流程本身不复杂，难点在于每一步都留下可回溯的记录，让后来的人能看懂为什么这样做。</p>
+      </div>
+      <div class="process-grid">
+        <article class="process-step">
+          <h3>采样建档</h3>
+          <p>记录采收时间、花序状态、晾晒环境与批次编号，为后续检测建立唯一标识。</p>
+        </article>
+        <article class="process-step">
+          <h3>蒸馏与检测</h3>
+          <p>按固定参数完成蒸馏，检测主要成分比例与含水率，并留存对照样本。</p>
+        </article>
+        <article class="process-step">
+          <h3>配方测试</h3>
+          <p>在不同基质中测试添加比例，同步记录感官评估与涂抹后的肤感变化。</p>
+        </article>
+        <article class="process-step">
+          <h3>档案发布</h3>
+          <p>整理数据与使用提示，标注适用场景与注意事项，公开至薰衣草实验室入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes with search -->
+  <section id="notes" class="alt-bg" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Ingredient Notes</span>
+        <h2 id="notes-title">成分笔记与近期资讯</h2>
+        <p>这里是薰衣草实验室入口的轻量内容区，收录短篇笔记与动态。输入关键词可以即时过滤，例如“稀释”“保存”“纯露”“复检”。</p>
+      </div>
+      <div class="search-row">
+        <label for="noteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索成分笔记</label>
+        <input type="search" id="noteSearch" placeholder="搜索笔记，如：稀释、保存、纯露、复检" autocomplete="off">
+        <button class="btn btn-ghost" type="button" id="noteReset">重置</button>
+      </div>
+      <div class="note-grid" id="noteGrid">
+        <article class="note" data-keywords="稀释 比例 基础">
+          <span class="tag">基础</span>
+          <h3>稀释不是越浓越好</h3>
+          <p>低比例往往更容易被日常接受。我们建议从 0.3% 起步观察，再根据实际场景调整，而不是一开始就追求强烈香气。</p>
+          <div class="note-foot">
+            <button class="mini-btn like-btn" data-like="n1"><span class="count">64</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="note" data-keywords="保存 避光 深色瓶">
+          <span class="tag">保存</span>
+          <h3>深色瓶的意义在于减缓变化</h3>
+          <p>光照会让部分成分比例缓慢改变。选择深色玻璃瓶、放在阴凉处，并在开封后按建议周期使用，是更稳妥的做法。</p>
+          <div class="note-foot">
+            <button class="mini-btn like-btn" data-like="n2"><span class="count">51</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="note" data-keywords="纯露 精油 区别">
+          <span class="tag">辨析</span>
+          <h3>纯露与精油不能互相替代</h3>
+          <p>纯露是蒸馏过程中的水相产物，浓度远低于精油。了解这个差别，可以避免在使用水剂时误用精油的剂量逻辑。</p>
+          <div class="note-foot">
+            <button class="mini-btn like-btn" data-like="n3"><span class="count">73</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="note" data-keywords="复检 批次 稳定">
+          <span class="tag">复检</span>
+          <h3>批次复检让档案更可靠</h3>
+          <p>同一产地的不同年份可能存在差异。通过复检确认含水率与气味轮廓，档案中的建议才不至于脱离实际。</p>
+          <div class="note-foot">
+            <button class="mini-btn like-btn" data-like="n4"><span class="count">39</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="note" data-keywords="敏感肌 测试 观察">
+          <span class="tag">使用</span>
+          <h3>敏感肌使用前的三个观察点</h3>
+          <p>先在耳后或前臂内侧小范围试用，观察二十四小时内的反应；选择更低稀释比例；出现不适时及时停用并清洗。</p>
+          <div class="note-foot">
+            <button class="mini-btn like-btn" data-like="n5"><span class="count">88</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="note" data-keywords="复方 搭配 雪松 甜橙">
+          <span class="tag">复方</span>
+          <h3>复方搭配的克制原则</h3>
+          <p>复方不是种类越多越好。以薰衣草为主体，搭配一到两种辅助香气，更容易保持清晰的层次感与稳定的日常体验。</p>
+          <div class="note-foot">
+            <button class="mini-btn like-btn" data-like="n6"><span class="count">47</span> 赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="noteEmpty">没有找到相关笔记，试试“稀释”“保存”或“纯露”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于薰衣草实验室入口的常见问答</h2>
+        <p>以下问题来自日常咨询中的高频疑问。回答以公开实验记录为依据，涉及个人使用时请结合自身情况判断。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">薰衣草实验室入口是什么性质的站点？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是一个面向公众开放的芳香植物研究窗口，内容围绕平静护肤成分实验、精油配方档案与产地追踪展开。所有记录都以公开、可复核为目标，不提供医疗建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">配方档案中的比例可以直接照搬吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>档案给出的是参考起点。实际使用时需要考虑基底类型、个人肤质与使用场景。我们更建议先按较低比例小范围试用，再决定是否调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一批原料是否值得记录？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会记录采样时间、花序状态、晾晒条件与含水率。气味轮廓是否清晰、主要成分比例是否稳定，往往是决定是否进入档案库的关键因素。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么强调避光与保存周期？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>光照与温度会影响成分比例，进而改变香气与使用体验。深色玻璃瓶配合阴凉存放，可以减缓这一过程，让档案中的描述更接近实际状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容多久更新一次？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>研究进展按季度公开，配方档案与成分笔记在完成复检后陆续发布。遇到换季或新批次入库，会补充相应的使用提示与观察要点。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>薰衣草实验室入口</h3>
+        <p>专注平静护肤成分实验与精油配方档案的芳香植物研究品牌站点。我们把每一次蒸馏、每一轮测试与每一份使用提示都留在这里，等待被认真阅读。</p>
+      </div>
+      <div>
+        <h3>研究入口</h3>
+        <ul>
+          <li><a href="#entries">平静护肤成分实验</a></li>
+          <li><a href="#archives">精油配方档案</a></li>
+          <li><a href="#timeline">研究进展记录</a></li>
+          <li><a href="#people">研究员团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#notes">成分笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#archives">基础稀释速查</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>精油使用前请先做小范围试用</li>
+          <li>避光保存并留意开封周期</li>
+          <li>纯露与精油请勿混用剂量</li>
+          <li>如出现不适应立即停用清洗</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 薰衣草实验室入口 · 芳香植物研究品牌站点</span>
+      <span>内容以公开实验记录为基础，仅供日常参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* Archive filter */
+  var tabs = document.querySelectorAll('.tab');
+  var items = document.querySelectorAll('#archiveGrid .archive-item');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(cat){
+    var visible = 0;
+    items.forEach(function(item){
+      var match = (cat === 'all' || item.dataset.cat === cat);
+      item.classList.toggle('hide', !match);
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){
+        t.classList.remove('is-active');
+        t.setAttribute('aria-selected','false');
+      });
+      tab.classList.add('is-active');
+      tab.setAttribute('aria-selected','true');
+      applyFilter(tab.dataset.filter);
+    });
+  });
+
+  /* Notes search */
+  var noteInput = document.getElementById('noteSearch');
+  var noteReset = document.getElementById('noteReset');
+  var notes = document.querySelectorAll('#noteGrid .note');
+  var noteEmpty = document.getElementById('noteEmpty');
+
+  function filterNotes(){
+    var q = noteInput.value.trim().toLowerCase();
+    var visible = 0;
+    notes.forEach(function(note){
+      var text = (note.textContent + ' ' + (note.dataset.keywords || '')).toLowerCase();
+      var match = q === '' || text.indexOf(q) !== -1;
+      note.classList.toggle('hide', !match);
+      if(match) visible++;
+    });
+    noteEmpty.classList.toggle('show', visible === 0);
+  }
+  noteInput.addEventListener('input', filterNotes);
+  noteReset.addEventListener('click', function(){
+    noteInput.value = '';
+    filterNotes();
+    showToast('已重置搜索结果');
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.contains('is-active')){
+        countEl.textContent = n - 1;
+        btn.classList.remove('is-active');
+      }else{
+        countEl.textContent = n + 1;
+        btn.classList.add('is-active');
+      }
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('is-active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Share */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('分享链接已生成，可复制发送给朋友');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
